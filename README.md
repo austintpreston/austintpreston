@@ -8,5 +8,6 @@
 <br>
 <br>
 **Incoming:**
+<br>
 🧮 Insurtech Product Architect - Simulation & Risk @ Aria Advisory
 <br><br>
