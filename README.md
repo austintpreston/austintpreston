@@ -6,5 +6,7 @@
 <br>
 👨‍💼 Advertising Executive @ Crestome
 <br>
-🧮 Incoming Insurtech Product Architect - Simulation & Risk @ Aria Advisory
+<br>
+**Incoming:**
+🧮 Insurtech Product Architect - Simulation & Risk @ Aria Advisory
 <br><br>
